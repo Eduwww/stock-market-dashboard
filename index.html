@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stock Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="dashboard">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>GoStock</h2>
+
+    <div class="investment-card">
+      <p>Total Investment</p>
+      <h3>$5,380.90</h3>
+      <span class="positive">+14.5%</span>
+    </div>
+
+    <nav>
+      <ul>
+        <li class="active">Home</li>
+        <li>Dashboard</li>
+        <li>Wallet</li>
+        <li>News</li>
+        <li>Stocks</li>
+      </ul>
+    </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Topbar -->
+    <div class="topbar">
+      <input type="text" placeholder="Search stocks...">
+      <div class="profile">👤 Eduardo</div>
+    </div>
+
+    <!-- Portfolio Cards -->
+    <section class="portfolio">
+      <div class="stock-card">
+        <h4>Apple</h4>
+        <p>$350.40</p>
+        <span class="negative">-1.10%</span>
+      </div>
+
+      <div class="stock-card">
+        <h4>Meta</h4>
+        <p>$140.45</p>
+        <span class="negative">-0.30%</span>
+      </div>
+
+      <div class="stock-card">
+        <h4>Microsoft</h4>
+        <p>$240.98</p>
+        <span class="positive">+0.85%</span>
+      </div>
+
+      <div class="stock-card">
+        <h4>Google</h4>
+        <p>$899.12</p>
+        <span class="negative">-0.04%</span>
+      </div>
+    </section>
+
+    <!-- Chart + Watchlist -->
+    <section class="bottom">
+
+      <div class="chart-container">
+        <div class="chart-header">
+          <h3>Apple Inc</h3>
+          <span>$150.70</span>
+        </div>
+        <canvas id="stockChart"></canvas>
+      </div>
+
+      <div class="watchlist">
+        <h3>My Watchlist</h3>
+
+        <div class="watch-item">
+          <span>SPOT</span>
+          <span>$310.40</span>
+          <span class="negative">-1.10%</span>
+        </div>
+
+        <div class="watch-item">
+          <span>ABNB</span>
+          <span>$132.72</span>
+          <span class="negative">-0.82%</span>
+        </div>
+
+        <div class="watch-item">
+          <span>SHOP</span>
+          <span>$325.57</span>
+          <span class="positive">+2.65%</span>
+        </div>
+
+        <div class="watch-item">
+          <span>SONY</span>
+          <span>$75.86</span>
+          <span class="positive">+0.45%</span>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
